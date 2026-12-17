@@ -1,0 +1,31 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Instellingen van PyCharm: persoonlijk en per computer verschillend
+# (vensterindeling, pad naar de Python-omgeving). PyCharm maakt de map
+# vanzelf opnieuw aan bij het openen van het project.
+.idea/
+
+# Virtuele omgeving en Python-tussenbestanden
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Het gebouwde Windows-programma (pyinstaller batterij.spec): altijd opnieuw te bouwen
+build/
+# Ook de zip achter de downloadknop in README.md hoort niet in git: die staat
+# als bijlage bij een GitHub Release. Een zip van 90 MB in git blijft voorgoed
+# in de geschiedenis, bij elke nieuwe versie opnieuw.
+dist/
+
+# Crashverslag van Git Bash: zegt niets over dit project
+bash.exe.stackdump
+
+# Opgehaalde weer- en prijsdata: altijd opnieuw op te halen
+data/
+
+# Eigen instellingen van de gebruiker (worden door de app bijgehouden)
+instellingen.json
+huidig_bestand.txt
+
+# Losse bestanden van de gebruiker, zoals bewaarde instellingen van anderen:
+# persoonlijke gegevens die niet bij het project horen
+diversen/

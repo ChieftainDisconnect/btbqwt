@@ -1,0 +1,12 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Instellingen van Streamlit voor deze app.
+#
+# Op dit moment zijn er geen: de app gebruikt de standaardwaarden van
+# Streamlit. Het bestand blijft bestaan omdat main.py en batterij.spec het
+# verwachten; een instelling die voor script én Windows-programma moet gelden,
+# hoort hier.
+#
+# Vervallen: [server] maxUploadSize = 1. Die begrensde het bestand bij
+# "Instellingen laden" toen dat nog een upload via de browser was. Laden gaat
+# nu via het venster van Windows (zie bestandskeuze.py) en er wordt niets meer
+# geüpload.
